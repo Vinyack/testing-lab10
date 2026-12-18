@@ -31,4 +31,4 @@ def get_user(name: str, age: int):
 
 @app.get("/sum")
 def summa(a: int, b: int):
-    return {"result": a - b}
+    return {"result": a + b}
